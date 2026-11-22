@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "fs": "^0.0.1-security"
+  }
+}

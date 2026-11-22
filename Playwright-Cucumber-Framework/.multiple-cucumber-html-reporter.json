@@ -1,0 +1,20 @@
+{
+    "jsonDir": "./reports",
+    "reportPath": "./reports/html",
+    "pageTitle": "LeafTaps Automation Report",
+    "reportName": "Playwright Cucumber Framework",
+    "displayDuration": true,
+    "humanReadableDuration": true,
+    "displayReportTime": true,
+    "metadata": {
+        "browser": {
+            "name": "chromium",
+            "version": "latest"
+        },
+        "device": "Local Machine",
+        "platform": {
+            "name": "Windows",
+            "version": "11"
+        }
+    }
+}

@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Playwright generated files
+.playwright-mcp/
+.playwright-cli/
+playwright-report/
+test-results/
+
+# Test reports
+allure-results/
+allure-report/
+custom-report/
+reports/
+
+# Cucumber reports
+cucumber-report/
+cucumber-reports/
+
+# Logs
+*.log
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# ZIP files
+*.zip
+*.zip
