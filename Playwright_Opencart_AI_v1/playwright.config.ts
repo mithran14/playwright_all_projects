@@ -1,3 +1,4 @@
+///<reference types="node"/>
 import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
@@ -14,8 +15,8 @@ export default defineConfig({
     //['json', { outputFile: 'reports/results.json' }], // JSON Report
     ['junit', { outputFile: 'reports/results.xml' }],  // JUnit XML Report
     ['./utils/CustomReporter.ts'], // Custom reporter
-    ['allure-playwright', { outputFolder: 'allure-results' }],  // Allure Report
-   
+    //['allure-playwright', { outputFolder: 'allure-results' }],  // Allure Report
+    ['allure-playwright', { resultsDir: 'allure-results' }],
   ],
   use: {
     trace: 'on-first-retry',
