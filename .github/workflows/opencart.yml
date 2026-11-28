@@ -1,0 +1,51 @@
+name: OpenCart Tests
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    defaults:
+      run:
+        working-directory: Playwright_Opencart_AI_v1
+
+    env:
+      CI: "true"
+      WEB_APP_URL: https://awesomeqa.com/ui/
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: Playwright_Opencart_AI_v1/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run product search test
+        run: npx playwright test tests/web/product-search.spec.ts --project=chromium
+
+      - name: Upload reports and test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: opencart-results
+          path: |
+            Playwright_Opencart_AI_v1/reports/
+            Playwright_Opencart_AI_v1/test-results/
+            Playwright_Opencart_AI_v1/allure-results/
+          retention-days: 7
