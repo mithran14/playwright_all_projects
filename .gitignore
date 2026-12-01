@@ -32,3 +32,6 @@ Thumbs.db
 # ZIP files
 *.zip
 *.zip
+
+/SonicFrameWork-main/data/apiData/oauthData.env
+/SonicFrameWork-main/logins/salesforceLogin.json
