@@ -1,0 +1,16 @@
+<<<<<<< HEAD
+node_modules/
+dist/
+.env
+logs/
+reports/
+=======
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+>>>>>>> 7af2628d01ddf816f76297b6b64e9c8be0c2a779
